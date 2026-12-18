@@ -3,7 +3,9 @@
 ![Flutter](https://img.shields.io/badge/Flutter-202020?style=flat-square&logo=flutter&logoColor=6CA7FF)
 ![Dart](https://img.shields.io/badge/Dart-%5E3.14.3-202020?style=flat-square&logo=dart&logoColor=6CA7FF&labelColor=292929)
 ![Plataforma](https://img.shields.io/badge/Plataforma-Android-202020?style=flat-square&logo=android&logoColor=7BCF9D&labelColor=292929)
-![Material 3](https://img.shields.io/badge/UI-Material%203-202020?style=flat-square&logo=materialdesign&logoColor=FF8600&labelColor=292929)
+![Material 3](https://img.shields.io/badge/UI-Material%203-202020?style=flat-square&logo=materialdesign&logoColor=FF8600&labelColor=292929) <br>
+
+
 Aplicativo open source de organização pessoal e rotina de estudos desenvolvido em Flutter, com foco em uso offline-first, interface enxuta e modal para agilidade nas tarefas do dia a dia.
 
 ## Estado atual
